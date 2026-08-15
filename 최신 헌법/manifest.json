@@ -1,0 +1,92 @@
+[
+  {
+    "title": "2025 경찰 2차 헌법",
+    "problem_original": "헌법 (1).pdf",
+    "solution_original": "2025 경찰 2차 헌법 해설 공기출.pdf",
+    "problem_pages": 4,
+    "solution_pages": 27,
+    "first_question": "역대 헌법상 경제질서",
+    "problem_sha256": "b45b5704e0ac8b945e8b98f02952f1b341fe7f6e44514956324ca270d662bdd4",
+    "solution_sha256": "aeceea64f987ab65818287d27482d5cbd510bd8bd4164ac6055668e712229af8"
+  },
+  {
+    "title": "2025 국가직 7급 헌법",
+    "problem_original": "250920 국가 7급 2차 헌법-가(2).pdf",
+    "solution_original": "2025 국가직 7급 헌법 해설 공기출(2).pdf",
+    "problem_pages": 5,
+    "solution_pages": 30,
+    "first_question": "통일관련 조항",
+    "problem_sha256": "f289ccf3f03aeccc2894f1999acab85d233076ab7d02d92d8837db1c56131720",
+    "solution_sha256": "80742fe9ebb2b891abc901f8cb34d0ab4b8acbfdae8903a75c8f9ab44e1fc0ef"
+  },
+  {
+    "title": "2025 국회직 9급 헌법",
+    "problem_original": "헌법 (2).pdf",
+    "solution_original": "2025 국회직 9급 헌법 해설 공기출.pdf",
+    "problem_pages": 4,
+    "solution_pages": 26,
+    "first_question": "국회의 입법절차",
+    "problem_sha256": "6ad37158df564ea602742908e7b27fde65315ce0e66ff3758f045d5833e990b2",
+    "solution_sha256": "337e3c1b44738d93d2396d349e829e76cfcdbc57418e2ab104809e5fb5285255"
+  },
+  {
+    "title": "2025 지방직 7급 헌법",
+    "problem_original": "251101 지방 7급 헌법-B(2).pdf",
+    "solution_original": "2025 지방직 7급 헌법 해설 공기출(2).pdf",
+    "problem_pages": 4,
+    "solution_pages": 24,
+    "first_question": "헌법전문",
+    "problem_sha256": "1b0944153e84eeccefe1b1045d5ea1702bc2aa8c551e660c31b9701e8d03063d",
+    "solution_sha256": "b17d680a45bff86bad13135eb3382b2f0e7cf8129feb74625361a9e17d21c4ca"
+  },
+  {
+    "title": "2025 해경 간부후보 헌법",
+    "problem_original": "해경.pdf",
+    "solution_original": "2025 해경 간부후보 헌법 해설 공기출.pdf",
+    "problem_pages": 13,
+    "solution_pages": 54,
+    "first_question": "헌법해석과 합헌적 법률해석",
+    "problem_sha256": "274b373fdc1fff9babffcbf3febdd9d20e06b0b8d28efe565e374a4b43396e40",
+    "solution_sha256": "3eeff30de85deca60b89d364cf263dbcde1bc48a7c35fb55311a645cbf6bf944"
+  },
+  {
+    "title": "2026 경찰 1차 헌법",
+    "problem_original": "헌법 (3).pdf",
+    "solution_original": "2026 경찰 1차 헌법 해설 공기출.pdf",
+    "problem_pages": 4,
+    "solution_pages": 26,
+    "first_question": "민주적 기본질서 및 자유민주적 기본질서",
+    "problem_sha256": "6f0c5e72b9a17a3da9498afee0c7f24ea539b94d5ad9aaab614f1b2a961e7cad",
+    "solution_sha256": "d0be1b8ec3f3ff459a6df8bbf7d5a75c1cfa1cbc3b36b74625dc2a99bffe78cb"
+  },
+  {
+    "title": "2026 경찰 간부후보 헌법",
+    "problem_original": "헌법.pdf",
+    "solution_original": "2026 경찰 간부후보 헌법 해설 공기출.pdf",
+    "problem_pages": 10,
+    "solution_pages": 53,
+    "first_question": "국적에 관한 설명",
+    "problem_sha256": "25dc22550a096fee286286cd8da14be18bb400e77ce4aad98c2d0ed77ac2d3bc",
+    "solution_sha256": "812f3af96076779aa74afe532950037daab1b150d84e7fc883404e9b5f414b32"
+  },
+  {
+    "title": "2026 국회직 8급 헌법",
+    "problem_original": "헌법 (4).pdf",
+    "solution_original": "2026 국회직 8급 헌법 해설 공기출.pdf",
+    "problem_pages": 8,
+    "solution_pages": 38,
+    "first_question": "거주·이전의 자유",
+    "problem_sha256": "e9e9690625ef4025621be7f50a86519117852fd5edc8635a60bc5c37b3e58916",
+    "solution_sha256": "af4144884d6d3d4b7a8c10b64ca1cb0e8901fb0426660d74963aae457c9000c8"
+  },
+  {
+    "title": "2026 법원직 9급 헌법",
+    "problem_original": "헌법 미정.pdf",
+    "solution_original": "2026 법원직 9급 헌법 해설 공기출.pdf",
+    "problem_pages": 5,
+    "solution_pages": 30,
+    "first_question": "헌법개정안에 대한 국회의 의결",
+    "problem_sha256": "1ece07c36b7c5aac21c8a26704cdecc8b940a550344c47212de2f66204589a9f",
+    "solution_sha256": "4cb5305cbf37be0a1f4c3aab899c2857953f521752f9d6c86d6be260918a047f"
+  }
+]

@@ -1,0 +1,40 @@
+검증 결과
+========================================================================
+총 업로드 파일: 18개
+정확히 매칭된 시험: 9세트
+미매칭 파일: 0개
+중복 파일: 0개
+
+검증 항목
+- 문제지와 해설지의 시행연도·시행처·직급을 확인함
+- 각 세트의 1번 문항을 직접 대조함
+- 결과 PDF의 페이지 수와 열림 여부를 확인함
+- 복사 전후 SHA-256이 동일하여 PDF 내용이 변경되지 않았음을 확인함
+
+2025 경찰 2차 헌법
+  문제 SHA-256: b45b5704e0ac8b945e8b98f02952f1b341fe7f6e44514956324ca270d662bdd4
+  해설 SHA-256: aeceea64f987ab65818287d27482d5cbd510bd8bd4164ac6055668e712229af8
+2025 국가직 7급 헌법
+  문제 SHA-256: f289ccf3f03aeccc2894f1999acab85d233076ab7d02d92d8837db1c56131720
+  해설 SHA-256: 80742fe9ebb2b891abc901f8cb34d0ab4b8acbfdae8903a75c8f9ab44e1fc0ef
+2025 국회직 9급 헌법
+  문제 SHA-256: 6ad37158df564ea602742908e7b27fde65315ce0e66ff3758f045d5833e990b2
+  해설 SHA-256: 337e3c1b44738d93d2396d349e829e76cfcdbc57418e2ab104809e5fb5285255
+2025 지방직 7급 헌법
+  문제 SHA-256: 1b0944153e84eeccefe1b1045d5ea1702bc2aa8c551e660c31b9701e8d03063d
+  해설 SHA-256: b17d680a45bff86bad13135eb3382b2f0e7cf8129feb74625361a9e17d21c4ca
+2025 해경 간부후보 헌법
+  문제 SHA-256: 274b373fdc1fff9babffcbf3febdd9d20e06b0b8d28efe565e374a4b43396e40
+  해설 SHA-256: 3eeff30de85deca60b89d364cf263dbcde1bc48a7c35fb55311a645cbf6bf944
+2026 경찰 1차 헌법
+  문제 SHA-256: 6f0c5e72b9a17a3da9498afee0c7f24ea539b94d5ad9aaab614f1b2a961e7cad
+  해설 SHA-256: d0be1b8ec3f3ff459a6df8bbf7d5a75c1cfa1cbc3b36b74625dc2a99bffe78cb
+2026 경찰 간부후보 헌법
+  문제 SHA-256: 25dc22550a096fee286286cd8da14be18bb400e77ce4aad98c2d0ed77ac2d3bc
+  해설 SHA-256: 812f3af96076779aa74afe532950037daab1b150d84e7fc883404e9b5f414b32
+2026 국회직 8급 헌법
+  문제 SHA-256: e9e9690625ef4025621be7f50a86519117852fd5edc8635a60bc5c37b3e58916
+  해설 SHA-256: af4144884d6d3d4b7a8c10b64ca1cb0e8901fb0426660d74963aae457c9000c8
+2026 법원직 9급 헌법
+  문제 SHA-256: 1ece07c36b7c5aac21c8a26704cdecc8b940a550344c47212de2f66204589a9f
+  해설 SHA-256: 4cb5305cbf37be0a1f4c3aab899c2857953f521752f9d6c86d6be260918a047f
